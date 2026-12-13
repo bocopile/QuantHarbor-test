@@ -1,0 +1,319 @@
+{
+  "regions": {
+    "app-header": {
+      "label": "공통 헤더(UI-08)",
+      "files": [
+        "src/components/Header.tsx"
+      ]
+    },
+    "env-pill": {
+      "label": "SYNTHETIC 환경 표시",
+      "files": [
+        "src/components/Header.tsx"
+      ]
+    },
+    "account-switcher": {
+      "label": "계좌 선택",
+      "files": [
+        "src/components/Header.tsx",
+        "src/App.tsx"
+      ]
+    },
+    "header-status": {
+      "label": "기준 시점 · 상태",
+      "files": [
+        "src/components/Header.tsx",
+        "src/components/StatusBadge.tsx"
+      ]
+    },
+    "app-nav": {
+      "label": "화면 이동",
+      "files": [
+        "src/components/Header.tsx"
+      ]
+    },
+    "assets-page": {
+      "label": "자산 화면(UI-01)",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-loading": {
+      "label": "자산 로딩 상태",
+      "files": [
+        "src/pages/AssetsPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "assets-empty": {
+      "label": "자산 빈 상태",
+      "files": [
+        "src/pages/AssetsPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "assets-error": {
+      "label": "자산 오류 상태",
+      "files": [
+        "src/pages/AssetsPage.tsx",
+        "src/components/StateView.tsx",
+        "src/api/client.ts"
+      ]
+    },
+    "assets-stale": {
+      "label": "STALE 안내",
+      "files": [
+        "src/pages/AssetsPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "assets-notice": {
+      "label": "응답 상태 안내",
+      "files": [
+        "src/pages/AssetsPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "assets-net-worth": {
+      "label": "통합 순자산",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-cash": {
+      "label": "통화별 현금",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-positions": {
+      "label": "보유 종목",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-weights": {
+      "label": "통화별 비중",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-reconciliation": {
+      "label": "대사 상태",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-blocking": {
+      "label": "신규 제출 차단 이유",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "assets-footnote": {
+      "label": "원장 순번 · 데이터 버전",
+      "files": [
+        "src/pages/AssetsPage.tsx"
+      ]
+    },
+    "coming-soon": {
+      "label": "아직 연결되지 않은 화면 안내",
+      "files": [
+        "src/pages/ComingSoonPage.tsx"
+      ]
+    },
+    "candidates-page": {
+      "label": "후보·승인 이력(UI-03)",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/App.tsx"
+      ]
+    },
+    "candidates-cli-notice": {
+      "label": "보호 CLI 안내(승인 버튼 없음)",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/pages/CandidateDetail.tsx"
+      ]
+    },
+    "candidates-controls": {
+      "label": "상태 필터 · 정렬",
+      "files": [
+        "src/pages/CandidatesPage.tsx"
+      ]
+    },
+    "candidates-list": {
+      "label": "후보·판단 목록",
+      "files": [
+        "src/pages/CandidatesPage.tsx"
+      ]
+    },
+    "candidates-loading": {
+      "label": "후보 로딩 상태",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidates-empty": {
+      "label": "후보 없음 상태",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidates-empty-filter": {
+      "label": "필터 결과 없음",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidates-error": {
+      "label": "후보 오류 상태",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx",
+        "src/api/client.ts"
+      ]
+    },
+    "candidates-notice": {
+      "label": "후보 응답 상태 안내",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidates-decisions-error": {
+      "label": "판단 조회 실패 안내",
+      "files": [
+        "src/pages/CandidatesPage.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidate-detail": {
+      "label": "후보 상세",
+      "files": [
+        "src/pages/CandidateDetail.tsx"
+      ]
+    },
+    "candidate-approvals": {
+      "label": "승인 이력",
+      "files": [
+        "src/pages/CandidateDetail.tsx"
+      ]
+    },
+    "candidate-cli-hint": {
+      "label": "후보 상세 CLI 안내",
+      "files": [
+        "src/pages/CandidateDetail.tsx"
+      ]
+    },
+    "candidate-detail-loading": {
+      "label": "후보 상세 로딩",
+      "files": [
+        "src/pages/CandidateDetail.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "candidate-detail-error": {
+      "label": "후보 상세 오류",
+      "files": [
+        "src/pages/CandidateDetail.tsx",
+        "src/components/StateView.tsx"
+      ]
+    },
+    "orders-page": {
+      "label": "주문·체결·대사(UI-04)",
+      "files": ["src/pages/OrdersPage.tsx", "src/App.tsx"]
+    },
+    "orders-controls": {
+      "label": "주문 상태 필터",
+      "files": ["src/pages/OrdersPage.tsx"]
+    },
+    "orders-list": {
+      "label": "주문 목록",
+      "files": ["src/pages/OrdersPage.tsx", "src/pages/OrderDetail.tsx"]
+    },
+    "orders-loading": {
+      "label": "주문 로딩 상태",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-empty": {
+      "label": "주문 없음 상태",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-empty-filter": {
+      "label": "필터 결과 없음",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-error": {
+      "label": "주문 오류 상태",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx", "src/api/client.ts"]
+    },
+    "orders-notice": {
+      "label": "주문 응답 상태 안내",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-linked": {
+      "label": "주소로 연결된 주문",
+      "files": ["src/pages/OrdersPage.tsx"]
+    },
+    "orders-reconciliation": {
+      "label": "대사 결과",
+      "files": ["src/pages/OrdersPage.tsx"]
+    },
+    "orders-recon-loading": {
+      "label": "대사 로딩 상태",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-recon-empty": {
+      "label": "대사 기록 없음",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "orders-recon-error": {
+      "label": "대사 오류 상태",
+      "files": ["src/pages/OrdersPage.tsx", "src/components/StateView.tsx"]
+    },
+    "order-detail": {
+      "label": "주문 상세",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-id-chain": {
+      "label": "ID 연결(후보→승인→의도→시도→주문→체결→원장→대사)",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-state": {
+      "label": "주문 상태 · 체결량 · 잔량 · 예약",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-fills": {
+      "label": "체결 내역",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-cancels": {
+      "label": "취소 요청 · 취소 완료",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-reservations": {
+      "label": "예약 이력",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-ledger": {
+      "label": "연결된 원장 사건",
+      "files": ["src/pages/OrderDetail.tsx"]
+    },
+    "order-detail-loading": {
+      "label": "주문 상세 로딩",
+      "files": ["src/pages/OrderDetail.tsx", "src/components/StateView.tsx"]
+    },
+    "order-detail-error": {
+      "label": "주문 상세 오류",
+      "files": ["src/pages/OrderDetail.tsx", "src/components/StateView.tsx"]
+    },
+    "session-hint": {
+      "label": "운영 세션 상태 · qh resume 안내",
+      "files": ["src/components/Header.tsx"]
+    }
+  }
+}

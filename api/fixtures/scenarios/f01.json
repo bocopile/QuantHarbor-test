@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "f01",
+  "description": "F01 여정 준비: 정책 적용 → 전 계좌 대사 READY → 재개 → 수동 BUY SYN-US-A 3 후보(예약 303). 승인·실행·체결은 사람이 qh로 한다. 체결 스크립트: 1주 @99+1, 2주 @98+2.",
+  "steps": [
+    { "op": "policy", "account": "SYN-ACCT-1" },
+    { "op": "reconcile", "account": "*" },
+    { "op": "resume" },
+    { "op": "propose", "account": "SYN-ACCT-1", "instrument": "SYN-US-A", "side": "BUY", "qty": "3", "intent": "F01", "as": "f01" },
+    { "op": "script", "match": "acct:SYN-ACCT-1", "fills": [
+      { "fill_id": "F01-1", "qty": "1", "price": "99.00", "fee": "1.00" },
+      { "fill_id": "F01-2", "qty": "2", "price": "98.00", "fee": "2.00" }
+    ] }
+  ]
+}

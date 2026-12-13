@@ -1,0 +1,48 @@
+{
+  "name": "qh-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QuantHarbor-test CORE API (SYNTHETIC ONLY)",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "eslint . && node scripts/check-tests.ts",
+    "licenses": "node scripts/gen-licenses.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:db": "node scripts/test-db.ts",
+    "build": "tsc --noEmit",
+    "start": "node src/http/server.ts",
+    "migrate": "node scripts/migrate.ts",
+    "verify:live": "node scripts/verify-live.mjs",
+    "qh": "node src/cli/main.ts",
+    "gate:core": "node scripts/gate-core.ts",
+    "seed:preview": "node scripts/seed-preview.ts"
+  },
+  "agentcrew": {
+    "service": {
+      "start": "npm run start",
+      "port": 4310,
+      "health": "/health"
+    },
+    "migrations": {
+      "up": "node scripts/migrate.ts up",
+      "down": "node scripts/migrate.ts down"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "fastify": "^5.12.9",
+    "pg": "^8.23.1"
+  }
+}

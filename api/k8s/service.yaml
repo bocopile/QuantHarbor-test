@@ -1,0 +1,15 @@
+# 클러스터 안에서만 쓰는 Service. app=qh-api 라벨로 stable·canary Pod를 함께 고른다(트래픽은 Pod 수 비율로 나뉜다).
+apiVersion: v1
+kind: Service
+metadata:
+  name: qh-api
+  labels:
+    app: qh-api
+spec:
+  type: ClusterIP
+  selector:
+    app: qh-api
+  ports:
+    - name: http
+      port: 4310
+      targetPort: 4310

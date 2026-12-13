@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "f04",
+  "description": "F04 여정 준비: 후보 둘(각 BUY 5주 = 예약 505), 가용 900. 둘 다 승인해도 하나만 예약·제출된다.",
+  "steps": [
+    { "op": "policy", "account": "SYN-ACCT-F04" },
+    { "op": "reconcile", "account": "*" },
+    { "op": "resume" },
+    { "op": "propose", "account": "SYN-ACCT-F04", "instrument": "SYN-US-A", "side": "BUY", "qty": "5", "intent": "F04-A", "as": "f04a" },
+    { "op": "propose", "account": "SYN-ACCT-F04", "instrument": "SYN-US-A", "side": "BUY", "qty": "5", "intent": "F04-B", "as": "f04b" }
+  ]
+}

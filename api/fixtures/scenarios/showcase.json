@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "name": "showcase",
+  "description": "화면 상태용 시드. SYN-ACCT-1: EXPIRED·DENIED·REVOKED 후보 / SYN-ACCT-F04: CONSUMED 후보 + FILLED 주문 / SYN-ACCT-F02: PARTIALLY_FILLED 주문 + CANCEL_PENDING 주문 / SYN-ACCT-F03: UNKNOWN 주문 / 마지막에 세션 STOPPED. 시각은 모두 가상 시계 기준 상대값이다.",
+  "steps": [
+    { "op": "policy", "account": "SYN-ACCT-1" },
+    { "op": "policy", "account": "SYN-ACCT-F02" },
+    { "op": "policy", "account": "SYN-ACCT-F03" },
+    { "op": "policy", "account": "SYN-ACCT-F04" },
+    { "op": "reconcile", "account": "*" },
+    { "op": "resume" },
+
+    { "op": "propose", "account": "SYN-ACCT-1", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-EXPIRED", "as": "expired" },
+    { "op": "advance", "minutes": "16" },
+    { "op": "refresh_quotes" },
+    { "op": "propose", "account": "SYN-ACCT-1", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-DENIED", "as": "denied" },
+    { "op": "deny", "candidate": "denied", "reason": "showcase: denied by owner" },
+    { "op": "propose", "account": "SYN-ACCT-1", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-REVOKED", "as": "revoked" },
+    { "op": "approve", "candidate": "revoked" },
+    { "op": "revoke", "candidate": "revoked" },
+
+    { "op": "propose", "account": "SYN-ACCT-F04", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-CONSUMED", "as": "consumed" },
+    { "op": "approve", "candidate": "consumed" },
+    { "op": "script", "match": "acct:SYN-ACCT-F04", "fills": [ { "fill_id": "SHOW-C-1", "qty": "1", "price": "99.00", "fee": "1.00" } ] },
+    { "op": "execute", "candidate": "consumed" },
+    { "op": "release", "candidate": "consumed", "count": 1 },
+    { "op": "sync", "account": "SYN-ACCT-F04" },
+
+    { "op": "propose", "account": "SYN-ACCT-F02", "instrument": "SYN-US-A", "side": "BUY", "qty": "3", "intent": "SHOW-PARTIAL", "as": "partial" },
+    { "op": "approve", "candidate": "partial" },
+    { "op": "script", "match": "acct:SYN-ACCT-F02", "fills": [
+      { "fill_id": "SHOW-P-1", "qty": "1", "price": "99.00", "fee": "1.00" },
+      { "fill_id": "SHOW-P-2", "qty": "2", "price": "98.00", "fee": "2.00" }
+    ] },
+    { "op": "execute", "candidate": "partial" },
+    { "op": "release", "candidate": "partial", "count": 1 },
+    { "op": "sync", "account": "SYN-ACCT-F02" },
+    { "op": "reconcile", "account": "SYN-ACCT-F02" },
+    { "op": "propose", "account": "SYN-ACCT-F02", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-CANCEL", "as": "cancelling" },
+    { "op": "approve", "candidate": "cancelling" },
+    { "op": "execute", "candidate": "cancelling" },
+    { "op": "cancel", "candidate": "cancelling" },
+
+    { "op": "propose", "account": "SYN-ACCT-F03", "instrument": "SYN-US-A", "side": "BUY", "qty": "1", "intent": "SHOW-UNKNOWN", "as": "unknown" },
+    { "op": "approve", "candidate": "unknown" },
+    { "op": "plan", "broker_op": "SUBMIT", "match": "acct:SYN-ACCT-F03", "fault": "LOSE_RESPONSE", "times": 1 },
+    { "op": "execute", "candidate": "unknown" },
+
+    { "op": "stop", "reason": "SHOWCASE_SESSION_STOPPED" }
+  ]
+}

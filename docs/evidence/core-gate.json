@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "gate": "core",
+  "verdict": "BLOCKED",
+  "tested_sha": "pending",
+  "run_at": "2026-12-13T09:49:54.428Z",
+  "database": "ABSENT",
+  "steps": [
+    {
+      "id": "test",
+      "command": "npm test",
+      "exit_code": 0,
+      "verdict": "PASS",
+      "tests": {
+        "passed": 614,
+        "failed": 0,
+        "skipped": 0,
+        "total": 614
+      },
+      "note": "ok"
+    },
+    {
+      "id": "test:db",
+      "command": "npm run test:db",
+      "exit_code": 1,
+      "verdict": "BLOCKED",
+      "tests": null,
+      "note": "BLOCKED: DATABASE_URL 없음"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "F01",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    },
+    {
+      "id": "F02",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    },
+    {
+      "id": "F03",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    },
+    {
+      "id": "F04",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    },
+    {
+      "id": "F05",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    },
+    {
+      "id": "F06",
+      "verdict": "BLOCKED",
+      "checks": 0,
+      "detail": "BLOCKED: DATABASE_URL 없음"
+    }
+  ],
+  "totals": {
+    "tests_passed": 614,
+    "tests_failed": 0,
+    "journeys_passed": 0
+  },
+  "blocked_reason": "BLOCKED: DATABASE_URL 없음"
+}

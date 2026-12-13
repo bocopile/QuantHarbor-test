@@ -1,0 +1,204 @@
+{
+  "schema_version": "core-v1",
+  "environment": "SYNTHETIC",
+  "sources": {
+    "_legend": "basis: SPEC = 기획서 값 그대로 · PLANNING_ANSWER_SUGGESTED = 기획 질문 답(사람 응답 없음, 추천안 자동 채택 — 사람이 정한 것이 아님) · ADR = 설계 결정 · ASSUMED = 기획서에 값이 없어 이 fixture가 임시로 정한 값(바꾸려면 사람 결정 필요)",
+    "currencies": { "basis": "SPEC", "ref": "Part A 9.1 FX/통화 표시, ADR core-v1" },
+    "initial_clock": { "basis": "ADR", "ref": "ADR-06 core-v1 초기 가상 시계" },
+    "instruments": { "basis": "SPEC", "ref": "Part A 9.1 종목 구성(SYN-US-A/US-E/KR-A/KR-E/X/UNKNOWN)" },
+    "calendar": { "basis": "ADR", "ref": "ADR-06 합성 달력 calendar-core-v1(실제 거래소 달력 아님). 9.1: '합성 정규장 fixture는 실제 거래소 달력으로 오인하지 않음'" },
+    "settings.quote_freshness_seconds": { "basis": "ADR", "ref": "ADR-06" },
+    "settings.analysis_slot_minutes": { "basis": "SPEC", "ref": "FR-05/FR-11 15분 분석 slot" },
+    "settings.candidate_ttl_minutes": { "basis": "PLANNING_ANSWER_SUGGESTED", "ref": "기획 질문 2-2: 후보는 생성 후 15분 또는 정규장 종료 중 이른 시각" },
+    "approval.valid_until": { "basis": "PLANNING_ANSWER_SUGGESTED", "ref": "기획 질문 2-2: 승인은 후보 만료를 넘지 못함" },
+    "settlement": { "basis": "PLANNING_ANSWER_SUGGESTED", "ref": "기획 질문 2-1: 체결 다음 합성 거래일 개장 시각의 settlement 사건(실제 T+1/T+2 아님)" },
+    "accounts": { "basis": "SPEC", "ref": "Part A 9.1 초기 상태, F02~F04는 새 fixture(계좌 상태 공유 금지)" },
+    "scenarios.F01": { "basis": "SPEC", "ref": "Part A 9.1 F01" },
+    "scenarios.F02": { "basis": "SPEC", "ref": "Part A 9.1 F02" },
+    "scenarios.F03": { "basis": "SPEC", "ref": "Part A 9.1 F03" },
+    "scenarios.F04": { "basis": "SPEC", "ref": "Part A 9.1 F04" },
+    "scenarios.F05": { "basis": "SPEC+ADR+ASSUMED", "ref": "9.1 F05(합 100%, 5%p, 최소 거래 금액 명시) + ADR-09. weight 0.45/0.45/0.10·max 0.60·min_trade 1.00은 ADR, objective·universe·max_order_amount·valid_from/until은 ASSUMED" },
+    "scenarios.PF-F03": { "basis": "SPEC", "ref": "12.4 PF-F03" },
+    "scenarios.PF-F04": { "basis": "SPEC", "ref": "12.4 PF-F04 + 기획 질문 3: CORE는 밴드 단일 모드, 2×2 truth table은 M6" },
+    "scenarios.PF-F05": { "basis": "SPEC", "ref": "12.4 PF-F05" },
+    "scenarios.PF-F06": { "basis": "SPEC", "ref": "12.4 PF-F06" }
+  },
+  "currencies": {
+    "USD": { "exponent": 2 },
+    "KRW": { "exponent": 0 }
+  },
+  "fx": [],
+  "initial_clock": "2027-03-10T14:30:00Z",
+  "settings": {
+    "quote_freshness_seconds": 60,
+    "analysis_slot_minutes": 15,
+    "candidate_ttl_minutes": 15
+  },
+  "approval": { "valid_until_cap": "CANDIDATE_EXPIRES_AT" },
+  "settlement": {
+    "rule": "NEXT_SYNTHETIC_TRADING_DAY_OPEN",
+    "event_type": "SETTLEMENT",
+    "note": "체결이 있었던 현지 날짜의 다음 합성 거래일 개장 시각. 실제 T+1/T+2 규칙이 아니다."
+  },
+  "instruments": [
+    { "instrument_id": "SYN-US-A", "market": "US", "exchange": "SYN-US", "currency": "USD", "product_type": "STOCK", "support_status": "SUPPORTED", "status_reason": null, "lot_size": 1 },
+    { "instrument_id": "SYN-US-E", "market": "US", "exchange": "SYN-US", "currency": "USD", "product_type": "ETF", "support_status": "SUPPORTED", "status_reason": null, "lot_size": 1 },
+    { "instrument_id": "SYN-KR-A", "market": "KR", "exchange": "SYN-KR", "currency": "KRW", "product_type": "STOCK", "support_status": "SUPPORTED", "status_reason": null, "lot_size": 1 },
+    { "instrument_id": "SYN-KR-E", "market": "KR", "exchange": "SYN-KR", "currency": "KRW", "product_type": "ETF", "support_status": "SUPPORTED", "status_reason": null, "lot_size": 1 },
+    { "instrument_id": "SYN-X", "market": "US", "exchange": "SYN-US", "currency": "USD", "product_type": "LEVERAGED_ETF", "support_status": "EXCLUDED", "status_reason": "INSTRUMENT_EXCLUDED_LEVERAGED", "lot_size": 1 },
+    { "instrument_id": "SYN-UNKNOWN", "market": "UNKNOWN", "exchange": "UNKNOWN", "currency": null, "product_type": "UNKNOWN", "support_status": "UNKNOWN", "status_reason": "INSTRUMENT_UNKNOWN", "lot_size": 1 }
+  ],
+  "calendar": {
+    "version": "calendar-core-v1",
+    "synthetic": true,
+    "source": "합성 달력. 실제 거래소 달력이 아니다.",
+    "markets": {
+      "US": {
+        "time_zone": "America/New_York",
+        "open": "09:30",
+        "close": "16:00",
+        "first_date": "2027-03-08",
+        "last_date": "2027-03-19",
+        "holidays": ["2027-03-12"],
+        "early_closes": { "2027-03-11": "13:00" }
+      },
+      "KR": {
+        "time_zone": "Asia/Seoul",
+        "open": "09:00",
+        "close": "15:30",
+        "first_date": "2027-03-08",
+        "last_date": "2027-03-19",
+        "holidays": ["2027-03-09"],
+        "early_closes": {}
+      }
+    }
+  },
+  "accounts": [
+    { "account_id": "SYN-ACCT-1", "scenario": "F01", "cash": { "USD": "1000.00", "KRW": "1000000" }, "cash_floor": { "USD": "100.00" }, "reserved": { "USD": "0.00" }, "positions": { "SYN-US-A": "0" }, "marks": { "SYN-US-A": { "amount": "100.00", "currency": "USD" } } },
+    { "account_id": "SYN-ACCT-F02", "scenario": "F02", "cash": { "USD": "1000.00", "KRW": "1000000" }, "cash_floor": { "USD": "100.00" }, "reserved": { "USD": "0.00" }, "positions": { "SYN-US-A": "0" }, "marks": { "SYN-US-A": { "amount": "100.00", "currency": "USD" } } },
+    { "account_id": "SYN-ACCT-F03", "scenario": "F03", "cash": { "USD": "1000.00", "KRW": "1000000" }, "cash_floor": { "USD": "100.00" }, "reserved": { "USD": "0.00" }, "positions": { "SYN-US-A": "0" }, "marks": { "SYN-US-A": { "amount": "100.00", "currency": "USD" } } },
+    { "account_id": "SYN-ACCT-F04", "scenario": "F04", "cash": { "USD": "1000.00", "KRW": "1000000" }, "cash_floor": { "USD": "100.00" }, "reserved": { "USD": "0.00" }, "positions": { "SYN-US-A": "0" }, "marks": { "SYN-US-A": { "amount": "100.00", "currency": "USD" } } },
+    { "account_id": "SYN-ACCT-2", "scenario": "ISOLATION", "cash": { "USD": "1000.00", "KRW": "1000000" }, "cash_floor": { "USD": "100.00" }, "reserved": { "USD": "0.00" }, "positions": { "SYN-US-A": "0" }, "marks": { "SYN-US-A": { "amount": "100.00", "currency": "USD" } } }
+  ],
+  "scenarios": {
+    "F01": {
+      "account_id": "SYN-ACCT-1",
+      "order": { "instrument_id": "SYN-US-A", "side": "BUY", "qty": "3", "limit_price": "100.00", "fee_per_share": "1.00", "currency": "USD" },
+      "initial": { "reserved": "303.00", "cash": "1000.00", "floor": "100.00", "available": "597.00" },
+      "fills": [
+        { "fill_id": "F01-FILL-1", "qty": "1", "price": "99.00", "fee": "1.00", "after": { "cash": "900.00", "position": "1", "reserved": "202.00", "available": "598.00" } },
+        { "fill_id": "F01-FILL-2", "qty": "2", "price": "98.00", "fee": "2.00", "after": { "cash": "702.00", "position": "3", "reserved": "0.00", "available": "602.00", "book_cost": "298.00" } }
+      ],
+      "duplicate_fill_effect": "NONE",
+      "valuation": { "mark_price": "100.00", "market_value": "300.00", "unrealized_pnl": "2.00" }
+    },
+    "F02": {
+      "account_id": "SYN-ACCT-F02",
+      "based_on": "F01 첫 체결까지만",
+      "after_first_fill": { "cash": "900.00", "position": "1", "reserved": "202.00" },
+      "cancel_pending": { "reserved": "202.00" },
+      "cancel_confirmed": { "reserved": "0.00", "cash": "900.00", "position": "1", "available": "800.00" }
+    },
+    "F03": {
+      "account_id": "SYN-ACCT-F03",
+      "initial_reserved": "303.00",
+      "available_while_unknown": "597.00",
+      "broker_submit_count": 1,
+      "release_before_ack_confirmed": false
+    },
+    "F04": {
+      "account_id": "SYN-ACCT-F04",
+      "candidates": [
+        { "side": "BUY", "qty": "5", "limit_price": "100.00", "fee_per_share": "1.00", "reserved": "505.00" },
+        { "side": "BUY", "qty": "5", "limit_price": "100.00", "fee_per_share": "1.00", "reserved": "505.00" }
+      ],
+      "combined_reserved": "1010.00",
+      "available": "900.00",
+      "winners_allowed": 1,
+      "max_total_reserved": "900.00"
+    },
+    "F05": {
+      "account_id": "SYN-ACCT-1",
+      "valid_policy": {
+        "schema_version": 1,
+        "account_id": "SYN-ACCT-1",
+        "sleeve_currency": "USD",
+        "objective": "synthetic-core-v1-balanced",
+        "universe": ["SYN-US-A", "SYN-US-E"],
+        "targets": [
+          { "instrument_id": "SYN-US-A", "weight": "0.45", "min_weight": "0", "max_weight": "0.60" },
+          { "instrument_id": "SYN-US-E", "weight": "0.45", "min_weight": "0", "max_weight": "0.60" }
+        ],
+        "cash_target_weight": "0.10",
+        "cash_min_weight": "0.10",
+        "cash_floor": "100.00",
+        "rebalance": { "mode": "BAND", "band": "0.05", "turnover_cap": "1.00", "turnover_cap_action": "NO_TRADE", "min_trade_amount": "1.00" },
+        "cost": { "model": "PER_SHARE", "per_share": "1.00" },
+        "quantity_reduction": "FORBID",
+        "max_order_amount": "500.00",
+        "valid_from": "2027-03-08T00:00:00Z",
+        "valid_until": "2027-03-19T23:59:59Z"
+      },
+      "invalid_variants": [
+        { "name": "weights-sum-1.10", "patch": { "targets.0.weight": "0.55" }, "expected_code": "POLICY_WEIGHT_SUM_INVALID", "candidates": 0 },
+        { "name": "required-field-missing", "remove": ["objective"], "expected_code": "POLICY_REQUIRED_FIELD_MISSING", "candidates": 0 },
+        { "name": "cash-floor-exceeds-cash", "patch": { "cash_floor": "2000.00" }, "expected_code": "POLICY_CASH_FLOOR_EXCEEDS_CASH", "candidates": 0 }
+      ]
+    },
+    "PF-F03": {
+      "cash": "1000.00",
+      "floor": "100.00",
+      "price": "100.00",
+      "fee_per_share": "1.00",
+      "requested_qty": "9",
+      "required": "909.00",
+      "available": "900.00",
+      "result": "BLOCKED",
+      "code": "INSUFFICIENT_AVAILABLE_CASH",
+      "max_affordable_qty": "8",
+      "cost_at_max": "808.00",
+      "remaining_cash_at_max": "192.00",
+      "available_after_max": "92.00",
+      "auto_reduce": false
+    },
+    "PF-F04": {
+      "targets": { "A": "0.60", "B": "0.40" },
+      "actual": { "A": "0.66", "B": "0.34" },
+      "band": "0.05",
+      "deviation": "0.06",
+      "one_way_turnover": "0.06",
+      "cap_cases": [
+        { "turnover_cap": "0.10", "action": "NO_TRADE", "expected": "CANDIDATE" },
+        { "turnover_cap": "0.05", "action": "NO_TRADE", "expected": "NONE", "code": "REBALANCE_TURNOVER_CAP_EXCEEDED" },
+        { "turnover_cap": "0.05", "action": "BLOCK", "expected": "BLOCKED", "code": "REBALANCE_TURNOVER_CAP_EXCEEDED" }
+      ],
+      "boundary": { "actual": { "A": "0.65", "B": "0.35" }, "expected": "NONE", "code": "REBALANCE_WITHIN_BAND" },
+      "deferred_to_M6": "정기·혼합 모드 2×2 truth table"
+    },
+    "PF-F05": {
+      "start_cash": "1000.00",
+      "events": [
+        { "event_id": "PF-F05-DEP-1", "type": "DEPOSIT", "amount": "100.00", "cash_after": "1100.00", "reserved": "0.00" },
+        { "event_id": "PF-F05-WD-1", "type": "WITHDRAWAL", "amount": "50.00", "cash_after": "1050.00" }
+      ],
+      "repeat_same_event_effect": "NONE",
+      "same_id_different_payload": "REJECT",
+      "counted_as_investment_return": false
+    },
+    "PF-F06": {
+      "targets": [
+        { "instrument_id": "SYN-US-A", "min_weight": "0.7" },
+        { "instrument_id": "SYN-US-E", "min_weight": "0.7" }
+      ],
+      "cash_min_weight": "0.1",
+      "min_sum": "1.5",
+      "expected_code": "POLICY_MIN_WEIGHT_SUM_EXCEEDS_ONE",
+      "candidates": 0
+    }
+  },
+  "blocked": [
+    { "id": "NFR-07", "reason": "성능 합격선: 기준 장비가 정해지지 않음" },
+    { "id": "SIM-13", "reason": "연구 성능 합격선: 기준 장비가 정해지지 않음" },
+    { "id": "NFR-09", "reason": "24h 시험: 기준 장비·장시간 실행 환경 미정" }
+  ]
+}

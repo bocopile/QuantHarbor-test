@@ -1,0 +1,137 @@
+id,title,milestone,related_ids,scope,status,test_name,reason_or_plan
+EXT-01,금융 특화 모델 평가 플랫폼,M5/M7,AI-01/04/05/11 SIM-06,DEFERRED,DEFERRED,,M5/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-02,투자 에이전트 간 경쟁 및 독립 평가,M5/M6,AI-05/06/11 SIM-11,DEFERRED,DEFERRED,,M5/M6: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-03,계층형 투자 메모리,M5,AI-07/09 ARC-06,DEFERRED,DEFERRED,,M5: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-04,시장 피드백 기반 프롬프트 개선,M6 기본 / X 실제 자동 최적화,AI-03/14 SIM-14,DEFERRED,DEFERRED,,M6 기본 / X 실제 자동 최적화: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-05,AI 기반 알파 팩터 및 전략 생성,M6 제한된 생성 / X 자유 코드,FR09 SIM-01/05/11/14/15 AI-14,DEFERRED,DEFERRED,,M6 제한된 생성 / X 자유 코드: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-06,팩터 독창성 및 복잡도 검사,M6 기본 / X 고급,EXT-05 SIM-06/11 NFR-15,DEFERRED,DEFERRED,,M6 기본 / X 고급: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-07,전략 진화 및 반복 연구,M6 1회 루프 / X 대규모,AI-14 SIM-11/14/15,DEFERRED,DEFERRED,,M6 1회 루프 / X 대규모: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-08,전략 성능 저하 감지,M6/M7,SIM-07/14 PF-20 AI-14,DEFERRED,DEFERRED,,M6/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-09,금융 특화 모델 교체 및 비교,M5 계약 / X 실제 모델,AI-01/11/12 EXT-01,DEFERRED,DEFERRED,,M5 계약 / X 실제 모델: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-10,Purged Walk-forward 검증,M6,SIM-05/06/11 PF-11,DEFERRED,DEFERRED,,M6: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-11,학습 데이터 오염 검증,M6,FR04 AI04/11 SIM05/06 EXT10,DEFERRED,DEFERRED,,M6: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-12,실제 시장 기반 장기 모의 평가,M7 합성 24h / X 실제 시장,NFR09 SIM05/15 AI12,DEFERRED,DEFERRED,,M7 합성 24h / X 실제 시장: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-13,Prompt Injection 내성,M5/M7,AI-02/04/10 ARC06 NFR04/05,DEFERRED,DEFERRED,,M5/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-14,MCP 도구 신뢰성 및 권한 검증,M5/M7,AI-02/10 ARC06 NFR16,DEFERRED,DEFERRED,,M5/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-15,투자 메모리 오염 방지,M5/M7,AI-07/10 EXT03/13 NFR05,DEFERRED,DEFERRED,,M5/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-16,증권사별 기능 및 권한 매트릭스,M0/M4 계약 / X 실제 연결,FR03/05/18/32 ARC02/06,IN_SCOPE,PLANNED,예정: M0/M4 합성 어댑터 계약·권한 매트릭스(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+EXT-17,국내외 공시·뉴스 교차 검증,M2/M5 합성,FR04 AI02/04/05 SIM06,DEFERRED,DEFERRED,,M2/M5 합성: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-18,이기종 투자 에이전트 협업,M5 내부 계약 / X 외부 A2A,AI-01/02/06/09 ARC02/06,DEFERRED,DEFERRED,,M5 내부 계약 / X 외부 A2A: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-19,전략 경쟁 및 성과 리더보드,M6,FR09 SIM07/11/12 UI07 PF15,DEFERRED,DEFERRED,,M6: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+EXT-20,학습 결과 검증 및 이전 버전 복원,M6/M7,AI-03/07/14 FR08/24 SIM14 NFR06,DEFERRED,DEFERRED,,M6/M7: 확장 요구는 CORE 통과 뒤 다음 범위(기획 답 1)
+PF-01,복수 포트폴리오 관리,M2/M5,FR02/06/07/25 ARC02/06,DEFERRED,DEFERRED,,복수 포트폴리오 엔터티는 다음 범위(ADR: 계좌 단위로 시작)
+PF-02,투자 목적 및 자산배분 정책,M3 / PRODUCT 확장,FR07/08/12 CORE01,IN_SCOPE,VERIFIED,"유효한 F05 정책은 수용되고, 합 110%·필수 누락·하한>현금·최소 비중 합 1.5는 각각 다른 이유 코드로 거부된다 | 거부된 정책은 저장되지 않고 이전 버전과 hash가 그대로이며 후보는 0건이다","정책 합 100%/110%·필수 누락·모순·유효 fixture, 후보 0·이전 정책 불변"
+PF-03,최적화 알고리즘 교체,M6 최소 / X 고급,FR09/12 SIM05/06/15 PF04/19,DEFERRED,DEFERRED,,M6 최소 / X 고급: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-04,LLM 투자 견해와 Black-Litterman,M6 합성 / X 실제 모델,AI04/05/11/12 PF03/05 FR12,DEFERRED,DEFERRED,,M6 합성 / X 실제 모델: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-05,기대수익·공분산·상관관계,M6,FR04 SIM04/06/07 PF03/04,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-06,시장·통화·산업·종목 위험,M3/M4 기본 / PRODUCT M6,FR03/06/07/16/17 SIM07/08,IN_SCOPE,PLANNED,예정: M3/M4 위험 한도 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+PF-07,주기·임계치·혼합 리밸런싱,M3 단일 / PRODUCT M6 전체,FR07/11/13 SIM05 PF08/10,IN_SCOPE,PARTIAL,"편차가 정확히 5%p(65/35)이면 거래 없음이고, 목표와 같으면(60/40) 편차 0이다 | A 66% / B 34% 대 목표 60/40은 편차 6%p · 편도 turnover 0.06이고 상한 0.10은 통과, 0.05는 초과다 | turnover가 상한과 정확히 같으면(0.06) 초과가 아니라 후보다",BAND 단일 모드(CORE M3). 정기·혼합·2×2 truth table은 M6
+PF-08,비용·회전율 인지 최적화,M6 / X 실제 시장비용,FR13/14/16/29 SIM05/07/11 PF07,DEFERRED,DEFERRED,,M6 / X 실제 시장비용: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-09,정수 주식 수량 및 잔여 현금,M3/M4,FR06/12/14/17 CORE01,IN_SCOPE,PARTIAL,"9주는 비용 909가 가용 900보다 커서 불가이고 수량을 자동으로 줄이지 않는다 | 8주 변환은 비용 808 · 잔여 현금 192 · 가용 92로 oracle과 같다 | 목표 금액은 lot 배수로 내림하고, 예약과 미결제 현금은 가용에서 빠지거나 들어가지 않는다",정수 수량·비용·잔여 현금·미결제 매도대금 선사용 0(M3). 예약 실데이터는 M4
+PF-10,목표와 실제 비중 비교,M3 / PRODUCT M5/M6,FR06/12/13/25 PF07,IN_SCOPE,PARTIAL,"목표와 실제가 같으면 모든 편차가 0이고, 비중 분모는 현금을 포함한 총자산이다 | A 66% / B 34% 대 목표 60/40은 편차 6%p · 편도 turnover 0.06이고 상한 0.10은 통과, 0.05는 초과다 | 활성 정책이 있으면 자산 조회가 목표·편차와 정책 버전을 보여 준다",총자산(현금 포함) 분모·편차·자산 API 목표 일치(M3). 화면 일치는 web 과제
+PF-11,복수 자산배분 전략 백테스트,M6,FR09/12 SIM05/06/07 EXT10 PF03,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-12,"10,000회 포트폴리오 시뮬레이션",M6,SIM01~04/07~10/13 PF11/13,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-13,시장 상황별 위험 및 스트레스,M6,SIM07/08/09 PF06 NFR04,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-14,리밸런싱 전후 효과 비교,M6,FR13/21 SIM05/07/12 PF08/10,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-15,벤치마크 대비 성과 평가,M6,SIM05/07/12 EXT19,DEFERRED,DEFERRED,,M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-16,정책 및 변경 이력,M3/M4,FR07/08/15/16 AI14 CORE03,IN_SCOPE,PARTIAL,"정책을 적용하면 새 불변 version과 hash가 생기고 과거 버전은 같은 hash로 재현된다 | 같은 내용은 표기·순서가 달라도 같은 hash이고 새 버전을 만들지 않는다 | 적용하면 활성 후보와 승인은 INVALIDATED가 되고 접수 주문과 예약은 그대로이며, 이전 버전 승인으로는 새 제출이 거부된다",불변 version/hash·diff·이전 승인 무효·과거 버전 재현(M3). 새 버전 승인 절차는 M4 보호 CLI
+PF-17,외부 입출금 관측과 재계산,M2/M3 기본 / PRODUCT M6,CORE02 FR02/06/12/14/21 PF02,IN_SCOPE,PARTIAL,"PF-F05 입금 100 → 1,100, 출금 50 → 1,050이고 같은 event_id는 효과 1회, 같은 ID 다른 payload는 거부된다 | 불완전한 입금 관측으로는 잔액을 늘리지 않는다(OBSERVATION_INCOMPLETE) | 입출금은 수익이 아니다: 원장에는 현금흐름으로 표시되고 보유 원가·미실현 손익은 변하지 않는다 | 출금은 가용금(결제 현금 − 예약 − 하한)을 넘으면 WITHDRAWAL_EXCEEDS_CASH로 거부된다",M2 현금 반영·멱등·불완전 거부까지. 입출금 뒤 목표 비중 재계산과 별도 후보 제안은 M3. 성과(수익률) 계산 자체는 M6이라 여기서는 현금흐름 표시와 원가·손익 불변까지 확인
+PF-18,포트폴리오 및 성과 대시보드,M5/M6,FR25/26 UI01/02/07/08 PF10/14/15,DEFERRED,DEFERRED,,M5/M6: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+PF-19,최적화 실패 및 제약 충돌,M3/M4 기본 / PRODUCT M6,FR07/12/13/16 SIM07 PF03/04,IN_SCOPE,PARTIAL,지원하지 않는 모드·수량 축소·모순된 경계·number 입력·모르는 필드도 구체적인 코드로 거부한다 | 9주는 비용 909가 가용 900보다 커서 불가이고 수량을 자동으로 줄이지 않는다 | 다른 통화에 현금이 있으면 모자란 금액을 수동 환전 필요 금액으로 안내하고 환전은 하지 않는다,정책 모순·부족 가용금/FX·후보 없음/BLOCKED 구분(M3). solver·timeout 입력은 M6
+PF-20,전략 성능 저하 및 재평가,M6/M7,EXT08/19/20 SIM07/14 PF15,DEFERRED,DEFERRED,,M6/M7: 포트폴리오 연구·최적화는 M6 다음 범위(기획 답 1)
+ARC-01,계층 책임 경계(UI/API/application/domain/persistence/합성 adapter),-,,IN_SCOPE,PARTIAL,실제 src/domain은 adapters·infra·app·http·cli·pg를 import하지 않는다 | domain이 http·cli·adapters·pg·infra·app 폴더를 import하면 위반이다,domain 경계까지. 다른 계층의 책임 경계는 계층이 생길 때 추가
+ARC-02,API 계약·오류 규약·ID/버전/UTC/통화/Decimal·권한·데이터 완전성,-,,IN_SCOPE,PARTIAL,"POST /api/v1/accounts는 405 READ_ONLY_API이고 PUT·PATCH·DELETE·HEAD도 모든 경로에서 405다 | 토큰이 없으면 401 AUTH_REQUIRED, 모르는 토큰·형식 오류는 401 AUTH_INVALID이고 reason·next_action이 있다 | 다른 계좌 토큰은 403 ACCOUNT_FORBIDDEN이고 본문에 스택·내부 정보가 없다 | 성공 응답은 schema_version·request_id·correlation_id·as_of·state·data_version·source_ref·page.complete를 모두 담는다 | limit·cursor가 틀리면 조용히 자르지 않고 400 INVALID_QUERY다 | 금액·수량·비중은 전부 decimal 문자열이고 JSON number는 seq·ledger_seq 정수뿐이다 | 내부 예외는 500 INTERNAL_ERROR로만 나가고 예외 메시지·스택은 응답에 없다",읽기 API 4개 경로(health·accounts·assets·ledger)까지. 나머지 경로와 계약 파일 갱신(correlation_id 등)은 계약 다음 버전에서
+ARC-03,트랜잭션 경계(승인 소비·예약·의도·원장·감사)와 외부 합성 호출 분리,-,,IN_SCOPE,PARTIAL,"트랜잭션 중간(outbox)에서 실패하면 승인·예약·intent가 하나도 남지 않고 제출도 0건이다 | 브로커 제출은 커밋 뒤에만 일어난다 — 제출 순간 승인은 이미 CONSUMED, 의도는 SUBMITTING, 예약은 303.00이다",실제 PostgreSQL 시험(test-db/m4-execution.test.ts·cli-process.test.ts)은 DATABASE_URL이 있는 npm run test:db에서 돈다(세션 DB 없이는 BLOCKED)
+ARC-04,주문·정책·승인 상태 머신과 invalid transition 차단,-,,IN_SCOPE,VERIFIED,"상태표: 종결 상태에서는 어디로도 갈 수 없고, UNKNOWN·REJECTED에서 SUBMITTING으로 가는 길이 없으며, FILLED→CANCEL_PENDING은 INVALID_TRANSITION이다 | 승인 상태표: 소비·철회·만료·무효·거절된 승인은 더 바뀌지 않고, 이유 코드가 상태를 말한다 | CLI: 체결 완료(FILLED) 주문을 취소하면 INVALID_TRANSITION, UNKNOWN 주문은 ORDER_STATE_UNKNOWN, 소비된 승인 철회는 APPROVAL_ALREADY_CONSUMED다",주문·승인 상태 머신과 invalid transition 차단
+ARC-05,합성 데이터·가상 시계·장애 주입 adapter 분리,-,,IN_SCOPE,PARTIAL,fixture 초기 시각 2027-03-10T14:30:00Z에서 시작하고 앞으로만 간다,가상 시계·fixture 분리까지. 장애 주입 어댑터는 M4
+ARC-06,보안: 인증·역할·계좌 범위·egress 제한·비밀 마스킹·감사,-,,IN_SCOPE,PARTIAL,실제 api/src 어디에도 합성 브로커 어댑터 밖의 HTTP 클라이언트 import·fetch 호출이 없다 | fetch 호출과 HTTP 클라이언트 import는 합성 브로커 어댑터 밖에서 위반이다,egress 정적 검사까지. 인증·역할·마스킹은 M4
+ARC-07,운영: 구성·의존성·마이그레이션·health·로그·백업·복원,-,,IN_SCOPE,PLANNED,예정: migrate up→down→up 리허설(실제 PostgreSQL 필요. DATABASE_URL이 없으면 BLOCKED),후속 과제에서 구현·검증. 지금은 시험 없음
+ARC-08,요구사항→결정→작업→코드→테스트→증적 추적,-,,IN_SCOPE,PARTIAL,"추적표에 Part A의 136개 추적 ID가 모두 한 번씩 있다 | 범위 밖 항목은 DEFERRED와 사유를, 미측정 항목은 BLOCKED와 사유를 가진다",추적표 초안까지. 코드·증적 열은 구현 과제마다 채운다
+FR-01,설치 및 환경,M0/M7,,IN_SCOPE,PLANNED,예정: README 설치·기동·종료 절차 + health/migration(M4 gate:core에서 실제 확인),후속 과제에서 구현·검증. 지금은 시험 없음
+FR-02,계좌 도입,M2,,IN_SCOPE,VERIFIED,"같은 event_id·같은 payload 재처리 시 현금·보유 변화가 1회뿐이다 | 원가 누락 import는 원가 UNKNOWN으로 남고 0이 되지 않는다 | 계좌 import(baseline)를 같은 내용으로 다시 넣으면 효과 1회, 같은 통화에 다른 baseline은 IMPORT_CONFLICT다",memory 저장소 기준으로 M2 수용 기준 충족. 계좌 import는 baseline 사건이다. DB 영속은 M4
+FR-03,종목 카탈로그,M1,,IN_SCOPE,PARTIAL,카탈로그 조회에서 US·KR 주식·ETF 네 종목이 시장·통화·상품 유형과 함께 SUPPORTED로 나온다 | 후보 대상: SUPPORTED 네 종목은 가능하고 SYN-X·SYN-UNKNOWN·목록 밖 종목은 이유 코드와 함께 불가다,도메인 카탈로그까지. 후보 생성 차단(FR-13)과 HTTP 조회는 M3·읽기 API 과제에서
+FR-04,시세 및 데이터 품질,M2,,IN_SCOPE,PARTIAL,"STALE·MISSING·PARTIAL·FAILED·조회 결과 없음은 서로 다른 상태와 이유로 나오고 값은 0이나 이전 값으로 바뀌지 않는다 | 시세가 신선하면 READY이고, 시계가 신선도 한도(60초)를 넘기면 STALE로 바뀐다 | READY가 아닌 시세는 후보·제출에 쓸 수 없다(isTradable)",상태 분리·freshness·무대체까지. revision·지식컷오프·권리 상태·미래 자료 차단(연구)은 M6. 후보·제출 차단은 M3/M4
+FR-05,시간·거래 세션,M1,,IN_SCOPE,PARTIAL,"개장 정각(03-10 14:30Z, DST 전 EST)은 허용한다 | 종료 1분 전은 허용하고 종료 정각(16:00 ET = 21:00Z)은 불허한다(경계 [open, close)) | 조기종료일(03-11) 13:00 ET = 18:00Z: 직전은 허용, 정각 이후는 MARKET_CLOSED_EARLY_CLOSE | 휴장일(03-12)은 정규장 시각이어도 MARKET_HOLIDAY로 거부한다 | DST 전환(03-14) 뒤 첫 거래일 03-15는 개장이 13:30Z로 한 시간 당겨진다(14:30Z 고정이 아니다) | slot 시작은 UTC epoch 15분 정렬이고 신선도 값을 바꿔도 변하지 않는다",달력·시계 경계까지. 실제 후보 실행 거부는 M3/M4 과제에서
+FR-06,현금 및 평가,M2,,IN_SCOPE,PARTIAL,"F01 사건열 재생 값이 단계마다 (1000,303,597)→(900,202,598,보유1)→(702,0,602,보유3,원가298), 평가 300·손익 2와 일치한다 | 검증된 FX가 없으면 /assets의 통합 순자산 state가 UNKNOWN이고 이유는 FX_UNVERIFIED다 | 검증된 FX가 있으면 통합 순자산은 KRW로 합산된다(1002.00 USD × 1300 + 1,000,000) | 매도대금은 결제 전까지 미결제로 따로 보이고 가용금에 들어가지 않으며, 결제 사건 뒤에 현금이 된다",독립 센트 oracle과 API 값 일치까지(memory). DB 값과의 일치·UI 일치는 M4·화면 과제. 예약은 M4가 만든다(지금은 저장소 입구)
+FR-07,포트폴리오 정책,M3,,IN_SCOPE,VERIFIED,"유효한 F05 정책은 수용되고, 합 110%·필수 누락·하한>현금·최소 비중 합 1.5는 각각 다른 이유 코드로 거부된다 | 거부된 정책은 저장되지 않고 이전 버전과 hash가 그대로이며 후보는 0건이다 | 지원하지 않는 모드·수량 축소·모순된 경계·number 입력·모르는 필드도 구체적인 코드로 거부한다",정책 v1 정적·상태 검증과 이유 코드(M3). 지원 모드는 BAND뿐
+FR-08,정책 변경,M3,,IN_SCOPE,PARTIAL,"정책을 적용하면 새 불변 version과 hash가 생기고 과거 버전은 같은 hash로 재현된다 | 변경 전 영향 목록(활성 후보·승인·접수 주문·예약)을 보여 주고, 영향 hash가 다르면 적용을 거부한다 | 적용하면 활성 후보와 승인은 INVALIDATED가 되고 접수 주문과 예약은 그대로이며, 이전 버전 승인으로는 새 제출이 거부된다",정책 변경·영향·이전 승인 무효까지(M3). 접수 주문·예약은 M4 실데이터 전이라 시험 입구로 보존만 확인
+FR-09,연구·전략 비교,M3/M6,,DEFERRED,DEFERRED,,연구·전략 비교는 M6(기획 답 1). M3의 정책 버전 비교는 PF-16이 맡는다
+FR-10,투자 AI 분석,M5,,DEFERRED,DEFERRED,,M5 투자 AI Harness는 다음 범위(기획 답 1)
+FR-11,분석 slot,M5,,DEFERRED,DEFERRED,,M5 분석 slot 운영은 다음 범위. 시간 설정 분리(15분 slot ≠ 신선도)는 FR-05에서 먼저 검증
+FR-12,목표 구성,M3,,IN_SCOPE,PARTIAL,"8주 변환은 비용 808 · 잔여 현금 192 · 가용 92로 oracle과 같다 | 목표가 없는 보유 종목은 편차·turnover에 들어가지 않는다(임의 청산 없음) | 목표와 실제가 같으면 모든 편차가 0이고, 비중 분모는 현금을 포함한 총자산이다",정수 목표·잔여 현금·누락 종목 비청산까지(M3). 전체/부분 목표 구분 화면은 M6
+FR-13,리밸런싱 후보,M3,,IN_SCOPE,VERIFIED,"A 66% / B 34% 대 목표 60/40, 상한 0.10이면 후보이고 편차·turnover가 응답에 있다 | 편차가 정확히 5%p(65/35)이면 거래 없음이고, 목표와 같으면(60/40) 편차 0이다 | 같은 slot에서 생성을 두 번 하면 후보 ID가 하나이고 시세·원장이 바뀌어도 후보 값은 그대로다 | 만료는 생성+15분과 정규장 종료 중 이른 시각이다: 장중은 +15분, 종료 10분 전은 종료 시각, 조기 종료일은 13:00 ET","BAND 후보·거래 없음·BLOCKED, 불변 ID·만료(M3). 승인·제출은 M4"
+FR-14,매도대금 의존 및 외화 부족,M3/M4,,IN_SCOPE,PARTIAL,"결제 사건 전에는 매도대금에 기대는 매수를 SETTLEMENT_PROCEEDS_PENDING으로 막고 결제 예정 시각을 알린다 | 결제 사건 뒤에는 같은 매수가 후보가 된다 | 다른 통화에 현금이 있으면 모자란 금액을 수동 환전 필요 금액으로 안내하고 환전은 하지 않는다 | 매도 체결 뒤 다음 합성 거래일 개장 전에는 대금이 가용에 들어가지 않고, 개장 시각 뒤 settle하면 들어간다",결제 전 매도대금 차단·수동 환전 안내(M3). 대사 확인 전 제출 0은 M4
+FR-15,보호된 승인,M4,,IN_SCOPE,VERIFIED,"유효한 owner가 맞는 값으로 승인하면 APPROVED가 되고 ALLOWED 감사 사건이 남는다 | 인증이 없으면 exit 3 AUTH_MISSING, 모르는 토큰이면 AUTH_INVALID이고 둘 다 감사에 남고 제출은 0건이다 | 만료된 후보는 CANDIDATE_EXPIRED로 거부한다(15분 TTL, 가상 시계 16분 뒤) | 거절한 후보는 CANDIDATE_DENIED, 철회한 승인의 후보는 APPROVAL_REVOKED로 다시 승인할 수 없다 | 다른 계좌로 승인하면 ACCOUNT_MISMATCH, 후보 hash·정책 버전·수량·행동이 다르면 각각 이유 코드로 거부한다 | 승인 유효기간이 후보 만료를 넘으면 APPROVAL_VALIDITY_EXCEEDS_CANDIDATE, 기본값은 후보 만료다 | auth rotate 뒤: 옛 토큰은 AUTH_INVALID, 이전 세대 승인은 INVALIDATED라 실행이 거부되고 제출은 0건이다 | 웹·HTTP에는 승인 경로가 없다 — POST·PUT·PATCH·DELETE는 405 READ_ONLY_API다",M4 보호 CLI 승인(qh approve·deny·revoke·auth rotate)
+FR-16,실행 직전 정책 검사,M4,,IN_SCOPE,PARTIAL,"승인 뒤 시세가 STALE이 되면 QUOTE_STALE로 거부하고 broker_call_log는 0건, 승인은 소비되지 않는다 | 세션이 STOPPED면 SESSION_STOPPED, 대사 뒤 원장이 바뀌면 RECONCILIATION_NOT_READY로 거부한다 | 위험 한도: 종목 집중도를 넘는 후보는 RISK_CONCENTRATION_EXCEEDED로 거부한다 | 정규장: 승인 뒤 실행 시점에 달력이 휴장이면 MARKET_HOLIDAY, 정규장 밖이면 MARKET_CLOSED_OUTSIDE_SESSION으로 거부하고 제출 0건·감사 사건이 남는다 | 최대 주문 금액: 실행 시점의 활성 정책 한도(299.00)가 주문 금액(300.00)보다 작으면 RISK_MAX_ORDER_AMOUNT_EXCEEDED로 거부하고 제출 0건·감사 사건이 남는다 | 조합 수는 재검사 조건 14 × 제출 결과 6 × 체결 통보 5 × 재요청 2 = 840가지다",정규장·최대 주문 금액 단계는 정상 흐름에서 앞 단계가 먼저 막아 닿지 않으므로 달력·정책 읽기를 주입해 시험한다(memory). 840가지 조합은 memory 저장소에서 돈다. 실제 PostgreSQL 시험(test-db/m4-execution.test.ts·cli-process.test.ts)은 DATABASE_URL이 있는 npm run test:db에서 돈다(세션 DB 없이는 BLOCKED)
+FR-17,예약과 동시성,M4,,IN_SCOPE,PARTIAL,"F04: 두 후보(각 505, 가용 900)를 동시에 실행하면 한 건만 예약되고 제출 1회, 나머지는 INSUFFICIENT_AVAILABLE_CASH다 | 같은 후보를 20개 동시에 실행하면 소비 1회·제출 1회, 나머지는 APPROVAL_ALREADY_CONSUMED다",실제 PostgreSQL 시험(test-db/m4-execution.test.ts·cli-process.test.ts)은 DATABASE_URL이 있는 npm run test:db에서 돈다(세션 DB 없이는 BLOCKED)
+FR-18,합성 주문,M4,,IN_SCOPE,VERIFIED,"실행하면 예약 303·가용 597, 체결 1 → 현금 900·예약 202·가용 598·보유 1, 체결 2 → 현금 702·예약 0·가용 602·보유 3·원가 298이다 | 트랜잭션 중간(outbox)에서 실패하면 승인·예약·intent가 하나도 남지 않고 제출도 0건이다 | 브로커 제출은 커밋 뒤에만 일어난다 — 제출 순간 승인은 이미 CONSUMED, 의도는 SUBMITTING, 예약은 303.00이다","합성 브로커 단일 egress, 커밋 뒤 의도당 1회 제출"
+FR-19,부분체결·취소,M4,,IN_SCOPE,VERIFIED,"같은 체결 통보를 다시 받아도 아무것도 바뀌지 않고, 중복·역순 통보도 같은 최종 값(702·0·602·보유 3)이 된다 | 취소 요청 뒤에도 확정 전에는 예약 202가 유지되고, 확정 뒤에는 예약 0·현금 900·보유 1·가용 800이다 | 취소 요청 뒤에 도착한 늦은 체결은 반영된다 — 3주가 모두 체결되면 FILLED이고 취소 요청은 닫힌다",체결 멱등·역순·중복·취소 확정
+FR-20,접수 상태불명,M4,,IN_SCOPE,VERIFIED,"UNKNOWN이 되고 예약 303·가용 597이 유지되며, 같은 승인 재요청·재시작 뒤에도 제출은 1회다 | 조회가 429를 반복하면 한도(3회)만큼만 묻고, 제출은 다시 보내지 않으며 UNKNOWN과 예약이 유지된다 | 인증 오류는 다시 묻지 않고(조회 1회) 제출도 재전송하지 않는다 | 제출이 timeout이고 브로커가 받지 못했으면 조회로 NOT_RECEIVED가 되고 예약이 풀리며, 대사는 그동안 PROVISIONAL이다",접수 상태불명(UNKNOWN)은 조회로만 해소
+FR-21,원장·대사,M2/M4,,IN_SCOPE,PARTIAL,"원장 재생과 브로커 관측이 모두 같고 조회가 완전하면 READY(확정)이다 | 대사 불일치는 BLOCKED이고 신규 제출을 막는 이유가 나온다 | 보유 수량이 다르면 RECON_POSITION_MISMATCH로 BLOCKED다 | 조회가 불완전(PARTIAL·FAILED·관측 없음)하면 PROVISIONAL이고 확정으로 표시하지 않는다 | 불완전한 조회에서도 이미 보인 불일치는 BLOCKED다 | 대사를 한 번도 하지 않았으면 UNKNOWN이고, READY 대사 뒤에 원장이 바뀌면 PROVISIONAL로 내려간다",memory 저장소와 합성 관측 기준(M2). 실제 DB 재생 일치와 열린 주문·UNKNOWN 주문 대사는 M4
+FR-22,중단과 재개,M4,,IN_SCOPE,VERIFIED,"stop 뒤 신규 실행은 SESSION_STOPPED, 재시작 뒤에도 STOPPED, 대사 READY 전 resume은 거부, 뒤에는 ACTIVE다 | 대사가 READY가 아니면 resume은 RECONCILIATION_NOT_READY(exit 6)로 거부하고 세션은 STOPPED로 남는다 | stop은 기존 주문의 추적을 막지 않는다 — STOPPED에서도 조회·취소가 된다",중단·수동 재개(qh stop·resume)
+FR-23,보고 및 감사,M4,,IN_SCOPE,VERIFIED,"F01 완료 뒤 보고에 현금 702·보유 3·예약 0·장부원가 298과 candidate→approval→intent→attempt→order→fill→ledger→reconciliation ID 사슬이 끊김 없이 들어간다 | 대사가 PROVISIONAL(마지막 대사 뒤 체결이 들어옴)이면 보고에 잠정으로 표시되고 확정으로 쓰이지 않는다 | UNKNOWN 주문이 있으면 대사가 맞아도 보고는 잠정이고 UNKNOWN 주문과 예약이 그대로 보인다 | 보고를 두 번 생성해도 broker_call_log 건수·원장·주문·예약이 변하지 않는다 | 전달 실패 주입 시 보고 상태 FAILED(REPORT_DELIVERY_FAILED), 운영 세션 STOPPED, 이후 신규 실행은 거부된다","memory 저장소 기준 + 대사 3상태 × 전달 2상태 행렬. 실제 PostgreSQL 시험(test-db/report.pg.test.ts)은 DATABASE_URL이 있어야 돌고 이 환경에서는 돌리지 못했다(BLOCKED). 전달은 로컬 파일뿐(외부 전송 없음). 보고 API 상세 경로는 계약 v0.3.0에 없어 설계 변경 요청 중"
+FR-24,복원,M7,,DEFERRED,DEFERRED,,M7 복원은 다음 범위(기획 답 1)
+FR-25,읽기 전용 Web,M5,,IN_SCOPE,PLANNED,"예정: 읽기 전용 화면 4개(UI-01·03·04·08) 시험(예정, 나머지 2개 화면은 다음 범위)",후속 과제에서 구현·검증. 지금은 시험 없음
+FR-26,사용 안내와 접근성,M5/M7,,DEFERRED,DEFERRED,,M5/M7 사용 안내·접근성: 읽기 화면 4개 이후 범위
+FR-27,영속 AI 작업/예산,M5,,DEFERRED,DEFERRED,,M5 영속 AI 작업·예산은 다음 범위
+FR-28,정정·기업행동,X,,DEFERRED,DEFERRED,,X: 정정·기업행동은 기본 범위 밖
+FR-29,비율 비용 및 시장 규칙 확장,X,,DEFERRED,DEFERRED,,X: 비율 비용·시장 규칙 확장은 기본 범위 밖
+FR-30,정책 비교 및 시도 기록 확장,X,,DEFERRED,DEFERRED,,X: 정책 비교·시도 기록 확장은 기본 범위 밖
+FR-31,배포/업데이트,M7,,DEFERRED,DEFERRED,,M7 배포·업데이트는 다음 범위
+FR-32,용량·유량·오류,M4/M7,,IN_SCOPE,PARTIAL,"브로커가 제출을 거절하면 REJECTED이고 예약이 풀린다(exit 4 BROKER_REJECTED) | 조회가 429를 반복하면 한도(3회)만큼만 묻고, 제출은 다시 보내지 않으며 UNKNOWN과 예약이 유지된다 | 인증 오류는 다시 묻지 않고(조회 1회) 제출도 재전송하지 않는다",장애 주입(응답 유실·timeout·429·인증 오류·거절)과 조회 재시도 한도는 시험. 용량·유량 한도 수치(NFR-07)는 기준 장비 미정으로 BLOCKED
+CORE-01,정밀도 및 직렬화,M1,,IN_SCOPE,VERIFIED,Money에 JS number를 주면 DECIMAL_NUMBER_INPUT으로 거부한다 | Money에 NaN·Infinity를 주면 DECIMAL_NOT_FINITE로 거부한다 | Money에 미지원 필드를 주면 SCHEMA_UNKNOWN_FIELD로 거부하고 필수 필드가 없으면 SCHEMA_REQUIRED_FIELD_MISSING이다 | USD+KRW 덧셈과 뺄셈과 비교는 CURRENCY_MISMATCH 오류다 | HALF_EVEN은 0.005 경계에서 짝수 쪽으로 간다 | 키 순서만 다른 같은 경제 입력은 canonical SHA-256이 같다 | Decimal·Money·Price·Quantity·FxRate는 뒤 0을 떼어 같은 값이면 같은 hash다,Part A CORE-01 수용 기준(경계·rounding·정규화·미지원 필드/NaN/Infinity 거부·같은 hash) 충족
+CORE-02,원장 사건 유형,M2/M4,,IN_SCOPE,PARTIAL,같은 event_id·같은 payload 재처리 시 현금·보유 변화가 1회뿐이다 | 같은 event_id·다른 payload는 CONFLICT로 거부된다 | 미지원 유형(dividend·split·fx·tax·정정)은 LEDGER_EVENT_TYPE_UNSUPPORTED로 거부되고 원장은 그대로다 | 원장 사건은 HTTP로 수정·삭제할 수 없고(405) 응답에서 꺼낸 사건을 바꿔도 저장소는 그대로다 | 사건 재처리 4 × 시세 상태 6 × FX 2 × 원가 2 = 96가지 조합이 모두 기대 표와 일치한다,memory 저장소 기준(지원 7유형 append-only). DB 수준의 수정·삭제 차단(트리거·권한)과 trade·fee·settlement의 주문 연동은 M4
+CORE-03,실행·승인 상태 머신,M4,,IN_SCOPE,VERIFIED,"상태표: 종결 상태에서는 어디로도 갈 수 없고, UNKNOWN·REJECTED에서 SUBMITTING으로 가는 길이 없으며, FILLED→CANCEL_PENDING은 INVALID_TRANSITION이다 | 승인 상태표: 소비·철회·만료·무효·거절된 승인은 더 바뀌지 않고, 이유 코드가 상태를 말한다 | CLI: 체결 완료(FILLED) 주문을 취소하면 INVALID_TRANSITION, UNKNOWN 주문은 ORDER_STATE_UNKNOWN, 소비된 승인 철회는 APPROVAL_ALREADY_CONSUMED다 | CLI: UNKNOWN 주문의 취소는 ORDER_STATE_UNKNOWN으로 거부된다",승인·주문 상태 머신
+AI-01,모델 Gateway 및 교체,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-02,도구 및 MCP 경계,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-03,Skills 및 프롬프트 버전,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-04,구조화 결과와 근거,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-05,독립 작성·검토,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-06,실행 그래프·동시성,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-07,Context 및 Memory,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-08,비용 및 예산,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-09,운영 관측 및 Replay,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-10,Prompt Injection 방어,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-11,모델 평가,M5/M7,,DEFERRED,DEFERRED,,M5/M7: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-12,실제 투자 LLM 활성화,X,,DEFERRED,DEFERRED,,X: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-13,자동 분석 주기,M5,,DEFERRED,DEFERRED,,M5: 투자 AI Harness는 다음 범위(기획 답 1)
+AI-14,실패 학습·전략 채택,M6,,DEFERRED,DEFERRED,,M6: 투자 AI Harness는 다음 범위(기획 답 1)
+SIM-01,실험 등록 및 고정 입력,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-02,"10,000 경로 실행",M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-03,재현성과 병렬화,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-04,재표본화 방법,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-05,백테스트 정합성,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-06,검증 데이터 및 과적합,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-07,위험 지표 및 통계,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-08,스트레스 및 장애,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-09,사전 확률 점검,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-10,작업 관리·복구,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-11,실험 기록 및 탐색,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-12,연구 보고·비교 UI,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-13,연구 성능,M6/M7,,BLOCKED,BLOCKED,,연구 성능 합격선의 기준 장비가 정해지지 않았다(기획 답 5)
+SIM-14,학습과 독립 채택,M6,,DEFERRED,DEFERRED,,M6: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+SIM-15,ML·강화학습·대량 탐색,X,,DEFERRED,DEFERRED,,X: 연구·10k 경로·최적화는 다음 범위(기획 답 1)
+UI-01,자산·현금·위험,M5,,IN_SCOPE,PLANNED,예정: UI-01 화면 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+UI-02,분석·근거·반론,M5,,DEFERRED,DEFERRED,,이번 화면 범위는 UI-01·03·04·08(기획 답 1). 분석·근거·반론은 M5
+UI-03,후보·승인 이력,M5,,IN_SCOPE,PLANNED,예정: UI-03 화면 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+UI-04,주문·체결·대사,M5,,IN_SCOPE,PLANNED,예정: UI-04 화면 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+UI-05,투자 AI 작업,M5,,DEFERRED,DEFERRED,,이번 화면 범위 밖. 투자 AI 작업은 M5
+UI-06,운영·연결·복원,M5,,DEFERRED,DEFERRED,,이번 화면 범위 밖. 운영·연결·복원은 M5/M7
+UI-07,연구 및 실험 비교,M6,,DEFERRED,DEFERRED,,이번 화면 범위 밖. 연구·실험 비교는 M6
+UI-08,통합 상태 및 UI 운영 규칙,M5/M7,,IN_SCOPE,PLANNED,예정: UI-08 화면 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+NFR-01,정확성(결정론적 산식 oracle 일치),-,,IN_SCOPE,PARTIAL,모든 모드가 -2.5..2.5 구간의 1/1000 격자 전체에서 oracle과 일치한다 | 센트 정수 oracle이 fixture의 입력에서 같은 값을 만든다,Decimal·fixture 산식까지. 원장·위험 산식 oracle은 M2~M4에서
+NFR-02,재현성(고정 입력의 경제 결과·canonical hash 동일),-,,IN_SCOPE,PARTIAL,키 순서만 다른 같은 경제 입력은 canonical SHA-256이 같다 | request_id·recorded_at 같은 비경제 메타는 어느 깊이에서든 hash에 영향을 주지 않는다,canonical hash까지. 후보·상태 hash 재현은 M3~M4에서
+NFR-03,감사성(후보→승인→의도→주문→체결→원장→대사→보고 연결),-,,IN_SCOPE,PARTIAL,F01 완료 뒤 보고에 현금 702·보유 3·예약 0·장부원가 298과 candidate→approval→intent→attempt→order→fill→ledger→reconciliation ID 사슬이 끊김 없이 들어간다,보고의 ID 사슬까지(F01). 화면 연결은 web 과제에서
+NFR-04,안전성(미확인·무권한·만료·중단·가용금 부족 제출 0),-,,IN_SCOPE,PARTIAL,"인증이 없으면 exit 3 AUTH_MISSING, 모르는 토큰이면 AUTH_INVALID이고 둘 다 감사에 남고 제출은 0건이다 | 승인 뒤 시세가 STALE이 되면 QUOTE_STALE로 거부하고 broker_call_log는 0건, 승인은 소비되지 않는다 | 세션이 STOPPED면 SESSION_STOPPED, 대사 뒤 원장이 바뀌면 RECONCILIATION_NOT_READY로 거부한다 | stop 뒤 신규 실행은 SESSION_STOPPED, 재시작 뒤에도 STOPPED, 대사 READY 전 resume은 거부, 뒤에는 ACTIVE다",미확인·무권한·만료·중단·가용금 부족 제출 0은 시험. F06 합성 시나리오 전체는 다음 범위
+NFR-05,보안(비인가 읽기/쓰기·교차 계좌·토큰 노출 0),-,,IN_SCOPE,PLANNED,예정: M4 보안 시험(예정),후속 과제에서 구현·검증. 지금은 시험 없음
+NFR-06,"영속성(RPO=0, 부분 반영 0, 중복 효과 0)",-,,IN_SCOPE,PLANNED,"예정: M4 영속성 시험(예정, 실제 PostgreSQL)",후속 과제에서 구현·검증. 지금은 시험 없음
+NFR-07,응답 성능 합격선,-,,BLOCKED,BLOCKED,,성능 합격선의 기준 장비가 정해지지 않았다(기획 답 5). 기준 장비 확정 전 PASS/FAIL 불가
+NFR-08,동시성(같은 후보 20개 동시 요청 등),-,,IN_SCOPE,PARTIAL,"F04: 두 후보(각 505, 가용 900)를 동시에 실행하면 한 건만 예약되고 제출 1회, 나머지는 INSUFFICIENT_AVAILABLE_CASH다 | 같은 후보를 20개 동시에 실행하면 소비 1회·제출 1회, 나머지는 APPROVAL_ALREADY_CONSUMED다",실제 PostgreSQL 시험(test-db/m4-execution.test.ts·cli-process.test.ts)은 DATABASE_URL이 있는 npm run test:db에서 돈다(세션 DB 없이는 BLOCKED)
+NFR-09,복구·24시간 장시간 실행,-,,BLOCKED,BLOCKED,,24h 장시간 시험은 기준 장비·장시간 실행 환경이 정해지지 않았다(기획 답 5)
+NFR-10,UI/UX 3개 목표 해상도·접근성,-,,DEFERRED,DEFERRED,,3개 목표 해상도(1440x900·1920x1080 실제 Chrome)는 M5/M7로 미룸. 이번에는 320·768·1280 미리보기 확인만(기획 답 4)
+NFR-11,"호환성(macOS arm64/Linux 컨테이너, Chrome)",-,,DEFERRED,DEFERRED,,Chrome·macOS arm64 호환 검증은 M7(기획 답 4)
+NFR-12,코드 품질(lint/typecheck/unit/integration/E2E),-,,IN_SCOPE,PARTIAL,시험의 .only·.skip·.todo·xit·fit은 lint 오류다 | 본문이 비었거나 expect가 없는 시험을 이름과 함께 찾는다,lint·typecheck·unit까지. integration·E2E는 M4 이후
+NFR-13,빠른 회귀·CI,M0/M7,,IN_SCOPE,PARTIAL,"본문이 비었거나 expect가 없는 시험을 이름과 함께 찾는다 | 입력 5 × 시각 6 × 종목 6 = 180가지를 모두 돌렸다 | DATABASE_URL이 없으면 gate:core는 core-gate.json에 BLOCKED를 쓰고 PASS를 쓰지 않으며, test:db는 exit 1이고 여정은 BLOCKED다","빠른 gate(lint·typecheck·test)와 gate:core 판정 규칙까지. 실제 DB gate:core PASS는 DATABASE_URL이 있는 환경에서만(이 환경은 BLOCKED)"
+NFR-14,문서·계약 정합,M7,,DEFERRED,DEFERRED,,M7 문서·계약 정합 최종 검증. 이번에는 README·추적표 초안만
+NFR-15,연구 격리 및 비용,M6/M7,,DEFERRED,DEFERRED,,M6/M7 연구 격리·비용은 연구 범위와 함께
+NFR-16,공급망 및 라이선스,M0/M7,,IN_SCOPE,PARTIAL,THIRD_PARTY_LICENSES.md는 package-lock.json에서 만든 것과 같다(낡지 않았다) | lock의 모든 패키지가 라이선스와 함께 목록에 있고 UNKNOWN이 없다,api 부분의 lock·라이선스 목록까지. web 부분·컨테이너·런타임 네트워크 검사는 이후

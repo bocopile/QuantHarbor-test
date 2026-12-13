@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "f03",
+  "description": "F03 여정 준비: 제출 응답이 유실된다(브로커는 주문을 받았다). 실행하면 UNKNOWN, 예약 303·가용 597 유지, 제출은 1회.",
+  "steps": [
+    { "op": "policy", "account": "SYN-ACCT-F03" },
+    { "op": "reconcile", "account": "*" },
+    { "op": "resume" },
+    { "op": "propose", "account": "SYN-ACCT-F03", "instrument": "SYN-US-A", "side": "BUY", "qty": "3", "intent": "F03", "as": "f03" },
+    { "op": "plan", "broker_op": "SUBMIT", "match": "acct:SYN-ACCT-F03", "fault": "LOSE_RESPONSE", "times": 1 },
+    { "op": "script", "match": "acct:SYN-ACCT-F03", "fills": [
+      { "fill_id": "F03-1", "qty": "3", "price": "99.00", "fee": "3.00" }
+    ] }
+  ]
+}

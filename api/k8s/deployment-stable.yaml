@@ -1,0 +1,39 @@
+# 안정판. 카나리(qh-api-canary)와 같은 이미지·같은 설정이고 replicas만 다르다. Service qh-api가 둘 다 고른다.
+# 이미지 이름은 배포 담당이 빌드한 태그로 바꾼다. 네임스페이스·비밀값·hostPath·privileged는 쓰지 않는다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: qh-api-stable
+  labels:
+    app: qh-api
+    track: stable
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: qh-api
+      track: stable
+  template:
+    metadata:
+      labels:
+        app: qh-api
+        track: stable
+    spec:
+      containers:
+        - name: api
+          image: qh-api:local
+          ports:
+            - containerPort: 4310
+          env:
+            - name: PORT
+              value: "4310"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 4310
+            initialDelaySeconds: 2
+            periodSeconds: 5
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi

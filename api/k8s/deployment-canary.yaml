@@ -1,0 +1,38 @@
+# 카나리. 안정판(qh-api-stable)과 같은 이미지·같은 설정, replicas 1. 새 이미지를 먼저 여기에만 올려 본다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: qh-api-canary
+  labels:
+    app: qh-api
+    track: canary
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: qh-api
+      track: canary
+  template:
+    metadata:
+      labels:
+        app: qh-api
+        track: canary
+    spec:
+      containers:
+        - name: api
+          image: qh-api:local
+          ports:
+            - containerPort: 4310
+          env:
+            - name: PORT
+              value: "4310"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 4310
+            initialDelaySeconds: 2
+            periodSeconds: 5
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi

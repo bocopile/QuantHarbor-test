@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "f02",
+  "description": "F02 여정 준비: F01과 같은 주문. 두 번째 체결(2주 @98+2)은 아직 방출되지 않았고, 취소 요청이 확정되면 사라진다.",
+  "steps": [
+    { "op": "policy", "account": "SYN-ACCT-F02" },
+    { "op": "reconcile", "account": "*" },
+    { "op": "resume" },
+    { "op": "propose", "account": "SYN-ACCT-F02", "instrument": "SYN-US-A", "side": "BUY", "qty": "3", "intent": "F02", "as": "f02" },
+    { "op": "script", "match": "acct:SYN-ACCT-F02", "fills": [
+      { "fill_id": "F02-1", "qty": "1", "price": "99.00", "fee": "1.00" },
+      { "fill_id": "F02-2", "qty": "2", "price": "98.00", "fee": "2.00" }
+    ] }
+  ]
+}
